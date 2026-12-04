@@ -30,7 +30,7 @@ export class TopViewModel extends ViewModel {
     {
         const response = app.getResponse();
         this.topText = response.has("TopText")
-            ? (response.get("TopText") as { word: string }).word
+            ? (response.get("TopText") as { "word": string }).word
             : "";
     }
 

@@ -1,17 +1,13 @@
 {
   "package": {
     "devDependencies": {
-      "@typescript-eslint/eslint-plugin": "*",
-      "@typescript-eslint/parser": "*",
-      "@eslint/eslintrc": "*",
-      "@eslint/js": "*",
       "typescript": "*",
-      "eslint": "*",
-      "eslint-plugin-unused-imports": "*",
-      "globals": "*"
+      "oxlint": "*",
+      "oxlint-tsgolint": "*",
+      "@stylistic/eslint-plugin": "*"
     },
     "scripts": {
-      "lint": "eslint src",
+      "lint": "oxlint --type-aware src",
       "typecheck": "npx @next2d/vite-plugin-next2d-auto-loader && tsc --noEmit"
     }
   }
