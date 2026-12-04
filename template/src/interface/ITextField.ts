@@ -11,7 +11,7 @@ export interface ITextField {
      *
      * @type {number}
      */
-    width: number;
+    "width": number;
 
     /**
      * @description テキストフィールドのX座標
@@ -19,5 +19,5 @@ export interface ITextField {
      *
      * @type {number}
      */
-    x: number;
+    "x": number;
 }

@@ -11,5 +11,5 @@ export interface IHomeTextResponse {
      *
      * @type {string}
      */
-    word: string;
+    "word": string;
 }

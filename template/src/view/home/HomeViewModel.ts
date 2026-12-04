@@ -40,7 +40,7 @@ export class HomeViewModel extends ViewModel {
     {
         const response = app.getResponse();
         this.homeText = response.has("HomeText")
-            ? (response.get("HomeText") as { word: string }).word
+            ? (response.get("HomeText") as { "word": string }).word
             : "";
     }
 

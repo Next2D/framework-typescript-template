@@ -16,7 +16,7 @@ npm run generate     # routing.jsonからView/ViewModelクラスを自動生成
 ## Lint / Type Check
 
 ```bash
-npm run lint         # ESLint
+npm run lint         # oxlint
 npm run typecheck    # Packages.ts / Config.ts を生成してから tsc --noEmit
 ```
 
